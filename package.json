@@ -1,0 +1,36 @@
+{
+  "name": "somnia",
+  "version": "1.0.0",
+  "description": "Derad Network testnet contracts on Somnia Shannon",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.ts --network somnia",
+    "fund:test": "hardhat run scripts/fund-test-accounts.ts --network somnia",
+    "test:network": "hardhat run scripts/test-network.ts --network somnia",
+    "generate:accounts": "hardhat run scripts/generate-accounts.ts",
+    "fund:20": "hardhat run scripts/fund-20-accounts.ts --network somnia",
+    "test:20": "hardhat run scripts/test-20-nodes.ts --network somnia",
+    "test:multi": "hardhat run scripts/test-multi-nodes.ts --network somnia",
+    "check:stakes": "hardhat run scripts/check-stakes.ts --network somnia",
+    "test:unstake": "hardhat run scripts/test-unstake.ts --network somnia",
+    "test:15": "hardhat run scripts/test-15-nodes.ts --network somnia",
+    "test:12": "hardhat run scripts/test-12-nodes.ts --network somnia"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@typechain/ethers-v6": "^0.5.1",
+    "@typechain/hardhat": "^9.1.0",
+    "hardhat": "^2.19.0",
+    "typechain": "^8.3.2",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts-upgradeable": "^5.4.0",
+    "@openzeppelin/hardhat-upgrades": "^3.9.1",
+    "dotenv": "^16.3.1"
+  }
+}
